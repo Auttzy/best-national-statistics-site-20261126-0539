@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Statistik Indonesia</title>
+<meta name="description" content="Portal statistik Indonesia: penduduk, ekonomi, harga, tenaga kerja dan daerah, dari publikasi resmi BPS, Bank Indonesia, World Bank dan IMF.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
+        <rect x="2" y="2" width="36" height="36" rx="8" fill="#0e6b5c"/>
+        <rect x="10" y="20" width="5" height="12" rx="1.5" fill="#f7f4ec"/>
+        <rect x="18" y="14" width="5" height="18" rx="1.5" fill="#e8a317"/>
+        <rect x="26" y="9" width="5" height="23" rx="1.5" fill="#f7f4ec"/>
+      </svg>
+      <span class="brand-name">NusaStat<em>Statistik Indonesia</em></span>
+    </a>
+    <div class="search-box">
+      <input type="search" id="site-search" placeholder="Cari indikator… mis. inflasi" aria-label="Cari indikator" autocomplete="off">
+      <ul id="search-results" class="search-results" hidden></ul>
+    </div>
+  </div>
+  <nav id="nav" class="site-nav" aria-label="Bagian utama"></nav>
+</header>
+<main id="view" class="view"></main>
+<footer class="site-footer">
+  <p><strong>NusaStat</strong> — portal statistik Indonesia yang dibuat mandiri, bukan situs resmi pemerintah.
+  Angka dari BPS, Bank Indonesia, World Bank dan IMF; tahun dan sumber dicantumkan di setiap grafik dan tabel.
+  Terakhir diperbarui 28 November 2026. <a href="#/tentang">Tentang &amp; metode</a></p>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
